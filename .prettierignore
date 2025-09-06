@@ -1,0 +1,15 @@
+# Игнорировать артефакты сборки
+build
+dist
+coverage
+
+# Игнорировать зависимости
+node_modules
+
+# Игнорировать файлы конфигурации
+*.lock
+package-lock.json
+pnpm-lock.yaml
+
+# Другие файлы
+.next
